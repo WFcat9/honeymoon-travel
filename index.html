@@ -1,0 +1,1460 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>新婚蜜月10天旅行攻略 | 桂林·北海·涠洲岛·南澳岛</title>
+<meta name="description" content="新婚蜜月10天旅行攻略，涵盖桂林山水、北海银滩、涠洲岛火山、南澳岛灯塔，慢节奏深度游。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --coral: #E07A5F;
+  --coral-light: #F4D3CA;
+  --sage: #81B29A;
+  --sage-light: #D4E8DE;
+  --sand: #F2CC8F;
+  --sand-light: #FDF2D9;
+  --navy: #3D405B;
+  --cream: #FEFBF6;
+  --warm-white: #FFFCF8;
+  --shadow: 0 4px 24px rgba(61,64,91,0.08);
+  --shadow-hover: 0 12px 40px rgba(61,64,91,0.15);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Noto Sans SC', 'Microsoft YaHei', sans-serif;
+  background: var(--warm-white);
+  color: var(--navy);
+  line-height: 1.8;
+  font-size: 15px;
+  overflow-x: hidden;
+}
+
+/* ====== NAV ====== */
+.nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  padding: 16px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: all 0.4s ease;
+  background: transparent;
+}
+.nav.scrolled {
+  background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 2px 20px rgba(0,0,0,0.06);
+  padding: 10px 40px;
+}
+.nav-logo {
+  font-family: 'Noto Serif SC', serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: white;
+  text-decoration: none;
+  transition: color 0.4s;
+}
+.nav.scrolled .nav-logo { color: var(--navy); }
+.nav-links { display: flex; gap: 28px; list-style: none; }
+.nav-links a {
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  color: rgba(255,255,255,0.85);
+  transition: all 0.3s;
+  position: relative;
+}
+.nav.scrolled .nav-links a { color: var(--navy); }
+.nav-links a:hover { color: var(--coral); }
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -4px; left: 0;
+  width: 0; height: 2px;
+  background: var(--coral);
+  transition: width 0.3s;
+}
+.nav-links a:hover::after { width: 100%; }
+
+/* ====== HERO / COVER ====== */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #2d3148 0%, #3D405B 30%, #5E6282 60%, #E07A5F 100%);
+}
+.hero-particles {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.particle {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.15;
+  animation: floatParticle 20s infinite ease-in-out;
+}
+@keyframes floatParticle {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-40px) rotate(180deg); }
+}
+
+.hero-badge {
+  font-family: 'Noto Serif SC', serif;
+  font-size: 13px;
+  letter-spacing: 8px;
+  text-transform: uppercase;
+  border: 1px solid rgba(255,255,255,0.3);
+  padding: 10px 32px;
+  margin-bottom: 36px;
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(4px);
+  color: rgba(255,255,255,0.9);
+  animation: fadeInUp 1s ease 0.2s both;
+}
+.hero h1 {
+  font-family: 'Noto Serif SC', serif;
+  font-size: clamp(42px, 7vw, 72px);
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 20px;
+  color: white;
+  text-shadow: 0 4px 30px rgba(0,0,0,0.2);
+  animation: fadeInUp 1s ease 0.4s both;
+}
+.hero-sub {
+  font-size: 18px;
+  font-weight: 300;
+  opacity: 0.85;
+  margin-bottom: 44px;
+  letter-spacing: 4px;
+  color: rgba(255,255,255,0.9);
+  animation: fadeInUp 1s ease 0.6s both;
+}
+.hero-route {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 48px;
+  animation: fadeInUp 1s ease 0.8s both;
+}
+.hero-stop {
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(8px);
+  padding: 10px 22px;
+  border-radius: 30px;
+  font-size: 15px;
+  font-weight: 500;
+  color: white;
+  border: 1px solid rgba(255,255,255,0.15);
+  transition: all 0.3s;
+}
+.hero-stop:hover {
+  background: rgba(255,255,255,0.22);
+  transform: translateY(-2px);
+}
+.hero-arrow { font-size: 20px; opacity: 0.5; color: white; }
+.hero-scroll {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: rgba(255,255,255,0.5);
+  font-size: 12px;
+  letter-spacing: 2px;
+  animation: fadeInUp 1s ease 1.2s both;
+}
+.scroll-line {
+  width: 1px; height: 40px;
+  background: rgba(255,255,255,0.3);
+  position: relative;
+  overflow: hidden;
+}
+.scroll-line::after {
+  content: '';
+  position: absolute;
+  top: -100%;
+  width: 100%; height: 100%;
+  background: white;
+  animation: scrollDown 2s infinite;
+}
+@keyframes scrollDown {
+  0% { top: -100%; }
+  100% { top: 100%; }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ====== SECTION COMMON ====== */
+.section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 80px 30px;
+}
+.section-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+.section-header h2 {
+  font-family: 'Noto Serif SC', serif;
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 12px;
+}
+.section-header .tagline {
+  font-size: 14px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+.divider-line {
+  width: 60px; height: 3px;
+  margin: 16px auto 0;
+  border-radius: 2px;
+}
+
+/* ====== OVERVIEW CARDS ====== */
+.overview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+.overview-card {
+  background: white;
+  border-radius: 20px;
+  padding: 0;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  opacity: 0;
+  transform: translateY(40px);
+  cursor: pointer;
+}
+.overview-card.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.overview-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-hover);
+}
+.overview-card-img {
+  height: 180px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+.overview-card-img::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 60%;
+  background: linear-gradient(transparent, rgba(0,0,0,0.5));
+}
+.overview-card-body {
+  padding: 24px 28px 28px;
+}
+.overview-card h3 {
+  font-family: 'Noto Serif SC', serif;
+  font-size: 22px;
+  margin-bottom: 8px;
+  color: var(--navy);
+}
+.overview-card .days {
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 12px;
+  letter-spacing: 1px;
+}
+.overview-card p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.8;
+}
+
+/* ====== ROUTE TIMELINE ====== */
+.route-section {
+  background: var(--cream);
+}
+.route-timeline {
+  position: relative;
+  padding-left: 60px;
+}
+.route-timeline::before {
+  content: '';
+  position: absolute;
+  left: 22px;
+  top: 0; bottom: 0;
+  width: 3px;
+  background: linear-gradient(to bottom, var(--coral), var(--sage), var(--sand));
+  border-radius: 2px;
+}
+.route-item {
+  position: relative;
+  margin-bottom: 32px;
+  opacity: 0;
+  transform: translateX(-20px);
+  transition: all 0.6s ease;
+}
+.route-item.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+.route-dot {
+  position: absolute;
+  left: -49px; top: 4px;
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 16px;
+  color: white;
+  z-index: 1;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+.route-card {
+  background: white;
+  border-radius: 16px;
+  padding: 24px 28px;
+  box-shadow: var(--shadow);
+  transition: all 0.3s;
+}
+.route-card:hover { box-shadow: var(--shadow-hover); }
+.route-card h4 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.route-card .route-days {
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 8px;
+}
+.route-card p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.7;
+}
+.route-tag {
+  display: inline-block;
+  background: var(--coral-light);
+  color: var(--coral);
+  font-size: 12px;
+  padding: 4px 14px;
+  border-radius: 12px;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+/* ====== DAY SECTION ====== */
+.day-section {
+  padding: 60px 0;
+}
+.day-section:nth-child(odd) { background: white; }
+.day-section:nth-child(even) { background: var(--cream); }
+
+.day-hero {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  height: 300px;
+  margin-bottom: 40px;
+  box-shadow: var(--shadow);
+}
+.day-hero-img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+.day-hero:hover .day-hero-img {
+  transform: scale(1.05);
+}
+.day-hero-overlay {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  padding: 30px;
+  background: linear-gradient(transparent, rgba(0,0,0,0.7));
+  color: white;
+}
+.day-hero-overlay .day-label {
+  font-size: 13px;
+  letter-spacing: 3px;
+  opacity: 0.8;
+  margin-bottom: 4px;
+}
+.day-hero-overlay h3 {
+  font-family: 'Noto Serif SC', serif;
+  font-size: 28px;
+  font-weight: 700;
+}
+.day-hero-overlay .theme {
+  font-size: 14px;
+  opacity: 0.8;
+  margin-top: 6px;
+}
+
+/* ====== SPOT CARDS ====== */
+.spot-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+.spot-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: all 0.4s ease;
+  opacity: 0;
+  transform: translateY(30px);
+}
+.spot-card.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.spot-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-hover);
+}
+.spot-card-img {
+  height: 180px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+.spot-card-num {
+  position: absolute;
+  top: 14px; left: 14px;
+  width: 32px; height: 32px;
+  border-radius: 50%;
+  background: var(--navy);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 14px;
+}
+.spot-card-body { padding: 20px 22px; }
+.spot-card-body h4 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: var(--navy);
+}
+.spot-meta {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.spot-meta span {
+  font-size: 12px;
+  padding: 3px 12px;
+  border-radius: 20px;
+  background: #F5F5F5;
+  color: #666;
+}
+.spot-meta .free { background: var(--sage-light); color: var(--sage); }
+.spot-meta .paid { background: var(--coral-light); color: var(--coral); }
+.spot-card-body p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.8;
+}
+.spot-tip {
+  margin-top: 12px;
+  padding: 12px 16px;
+  background: var(--sand-light);
+  border-radius: 10px;
+  font-size: 13px;
+  color: #8B7355;
+  border-left: 3px solid var(--sand);
+}
+
+/* ====== TRANSFER BOX ====== */
+.transfer-box {
+  background: linear-gradient(135deg, var(--navy), #5E6282);
+  color: white;
+  border-radius: 16px;
+  padding: 28px 32px;
+  margin: 32px 0;
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+.transfer-box h4 {
+  font-family: 'Noto Serif SC', serif;
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+.transfer-box p {
+  font-size: 14px;
+  opacity: 0.85;
+  line-height: 1.8;
+}
+
+/* ====== FOOD ====== */
+.food-section { background: var(--cream); }
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+.food-card {
+  background: white;
+  border-radius: 14px;
+  padding: 22px;
+  box-shadow: var(--shadow);
+  transition: all 0.3s;
+  opacity: 0;
+  transform: translateY(20px);
+}
+.food-card.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.food-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+}
+.food-card h4 {
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--navy);
+}
+.food-card p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.7;
+}
+
+/* ====== TIPS ====== */
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+.tip-card {
+  background: white;
+  border-radius: 14px;
+  padding: 22px;
+  box-shadow: var(--shadow);
+  display: flex;
+  gap: 14px;
+  transition: all 0.3s;
+  opacity: 0;
+  transform: translateY(20px);
+}
+.tip-card.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.tip-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+}
+.tip-icon {
+  width: 40px; height: 40px;
+  border-radius: 50%;
+  background: var(--coral);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+/* ====== TABLE ====== */
+.info-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 14px;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+.info-table th {
+  background: var(--navy);
+  color: white;
+  padding: 14px 18px;
+  text-align: left;
+  font-weight: 600;
+}
+.info-table td {
+  padding: 12px 18px;
+  border-bottom: 1px solid #EEE;
+}
+.info-table tr:last-child td { border-bottom: none; }
+.info-table tr:nth-child(even) td { background: #FAFAFA; }
+
+/* ====== CTA / FINAL ====== */
+.final-section {
+  background: linear-gradient(135deg, var(--navy), #5E6282);
+  color: white;
+  text-align: center;
+  padding: 80px 30px;
+}
+.final-section h2 {
+  font-family: 'Noto Serif SC', serif;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+.final-section p {
+  font-size: 16px;
+  opacity: 0.85;
+  line-height: 1.9;
+  max-width: 500px;
+  margin: 0 auto;
+}
+.final-section .footer-note {
+  margin-top: 30px;
+  font-size: 13px;
+  opacity: 0.5;
+  letter-spacing: 2px;
+}
+
+/* ====== BACK TO TOP ====== */
+.back-top {
+  position: fixed;
+  bottom: 30px; right: 30px;
+  width: 48px; height: 48px;
+  border-radius: 50%;
+  background: var(--coral);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(224,122,95,0.4);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px);
+  transition: all 0.4s;
+  z-index: 999;
+  border: none;
+}
+.back-top.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+.back-top:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(224,122,95,0.5);
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 768px) {
+  .nav { padding: 12px 20px; }
+  .nav-links { gap: 16px; }
+  .nav-links a { font-size: 13px; }
+  .section { padding: 50px 18px; }
+  .overview-grid { grid-template-columns: 1fr; }
+  .spot-grid { grid-template-columns: 1fr; }
+  .food-grid { grid-template-columns: 1fr; }
+  .tips-grid { grid-template-columns: 1fr; }
+  .route-timeline { padding-left: 50px; }
+  .hero h1 { font-size: 36px; }
+  .day-hero { height: 220px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ====== NAV ====== -->
+<nav class="nav" id="nav">
+  <a href="#hero" class="nav-logo">蜜月旅行攻略</a>
+  <ul class="nav-links">
+    <li><a href="#overview">行程总览</a></li>
+    <li><a href="#guilin">桂林</a></li>
+    <li><a href="#beihai">北海</a></li>
+    <li><a href="#weizhou">涠洲岛</a></li>
+    <li><a href="#nanao">南澳岛</a></li>
+    <li><a href="#tips">实用攻略</a></li>
+  </ul>
+</nav>
+
+<!-- ====== HERO ====== -->
+<section class="hero" id="hero">
+  <div class="hero-particles" id="particles"></div>
+  <div class="hero-badge">Honeymoon Travel Guide</div>
+  <h1>新婚蜜月<br>10天旅行攻略</h1>
+  <p class="hero-sub">山水 · 海岛 · 慢生活</p>
+  <div class="hero-route">
+    <span class="hero-stop">桂林</span>
+    <span class="hero-arrow">→</span>
+    <span class="hero-stop">北海</span>
+    <span class="hero-arrow">→</span>
+    <span class="hero-stop">涠洲岛</span>
+    <span class="hero-arrow">→</span>
+    <span class="hero-stop">南澳岛</span>
+  </div>
+  <p style="font-size:14px;opacity:0.6;max-width:500px;line-height:1.9;animation:fadeInUp 1s ease 1s both;">
+    从桂林山水甲天下，到北海银滩踏浪，<br>
+    从涠洲岛火山秘境，到南澳岛灯塔日落——<br>
+    不赶时间，只追风景。
+  </p>
+  <div class="hero-scroll">
+    <span>向下滚动</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ====== OVERVIEW ====== -->
+<section class="section" id="overview">
+  <div class="section-header">
+    <h2>行程总览</h2>
+    <p class="tagline" style="color:var(--coral);">THREE DESTINATIONS · TEN DAYS</p>
+    <div class="divider-line" style="background:var(--coral);"></div>
+  </div>
+  <div class="overview-grid">
+    <div class="overview-card" onclick="document.getElementById('guilin').scrollIntoView({behavior:'smooth'})">
+      <div class="overview-card-img" style="background-image:url('images/guilin.jpg')"></div>
+      <div class="overview-card-body">
+        <h3>桂林</h3>
+        <p class="days">Day 1 — Day 3 · 3天2晚</p>
+        <p>象鼻山打卡、漓江游船赏山水、阳朔西街漫步、相公山看日出、兴坪古镇寻20元背景</p>
+      </div>
+    </div>
+    <div class="overview-card" onclick="document.getElementById('beihai').scrollIntoView({behavior:'smooth'})">
+      <div class="overview-card-img" style="background-image:url('images/beihai.jpg')"></div>
+      <div class="overview-card-body">
+        <h3>北海 & 涠洲岛</h3>
+        <p class="days">Day 4 — Day 8 · 5天4晚</p>
+        <p>银滩踏浪、侨港风情街、涠洲岛环岛骑行、鳄鱼山火山公园、五彩滩日出、石螺口潜水</p>
+      </div>
+    </div>
+    <div class="overview-card" onclick="document.getElementById('nanao').scrollIntoView({behavior:'smooth'})">
+      <div class="overview-card-img" style="background-image:url('images/nanao.jpg')"></div>
+      <div class="overview-card-body">
+        <h3>南澳岛</h3>
+        <p class="days">Day 9 — Day 10 · 2天1晚</p>
+        <p>南澳大桥自驾、长山尾灯塔日落、三囱崖冰淇淋灯塔、青澳湾踏浪、2号公路电影感打卡</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== ROUTE TIMELINE ====== -->
+<section class="section route-section" id="route">
+  <div class="section-header">
+    <h2>全程路线图</h2>
+    <p class="tagline" style="color:var(--navy);">FULL ROUTE MAP</p>
+    <div class="divider-line" style="background:var(--navy);"></div>
+  </div>
+  <div class="route-timeline">
+    <div class="route-item">
+      <div class="route-dot" style="background:var(--coral);">1</div>
+      <div class="route-card">
+        <h4>桂林市区</h4>
+        <p class="route-days">Day 1 · 轻松逛吃 + 夜景打卡</p>
+        <p>抵达桂林 → 象鼻山 → 东西巷 → 日月双塔 → 两江四湖夜游</p>
+      </div>
+    </div>
+    <div class="route-item">
+      <div class="route-dot" style="background:var(--sage);">2</div>
+      <div class="route-card">
+        <h4>漓江 & 阳朔</h4>
+        <p class="route-days">Day 2 · 山水精华一日游</p>
+        <p>漓江游船 → 阳朔 → 十里画廊骑行 → 西街逛吃</p>
+      </div>
+    </div>
+    <div class="route-item">
+      <div class="route-dot" style="background:var(--sand);color:var(--navy);">3</div>
+      <div class="route-card">
+        <h4>兴坪 & 转场北海</h4>
+        <p class="route-days">Day 3 · 日出古镇 + 转场</p>
+        <p>相公山日出 → 兴坪古镇 → 20元背景 → 动车前往北海（约4.5小时）</p>
+        <span class="route-tag">🚄 桂林→北海 动车约4.5小时</span>
+      </div>
+    </div>
+    <div class="route-item">
+      <div class="route-dot" style="background:var(--coral);">4</div>
+      <div class="route-card">
+        <h4>北海 & 银滩</h4>
+        <p class="route-days">Day 4-5 · 海边城市漫步</p>
+        <p>银滩 → 侨港风情街 → 冠头岭 → 流下村 → 紫霞湾</p>
+      </div>
+    </div>
+    <div class="route-item">
+      <div class="route-dot" style="background:#6B8E9F;">5</div>
+      <div class="route-card">
+        <h4>涠洲岛</h4>
+        <p class="route-days">Day 6-7 · 火山海岛慢生活</p>
+        <p>鳄鱼山 → 五彩滩 → 南湾街 → 天主教堂 → 贝壳沙滩 → 石螺口日落</p>
+      </div>
+    </div>
+    <div class="route-item">
+      <div class="route-dot" style="background:var(--coral);">6</div>
+      <div class="route-card">
+        <h4>北海老城 & 转场</h4>
+        <p class="route-days">Day 8 · 怀旧 + 转场南澳</p>
+        <p>北海老街 → 金滩 → 转场南澳岛</p>
+        <span class="route-tag">🚄 北海→汕头 动车约6小时</span>
+      </div>
+    </div>
+    <div class="route-item">
+      <div class="route-dot" style="background:var(--sand);color:var(--navy);">7</div>
+      <div class="route-card">
+        <h4>南澳岛</h4>
+        <p class="route-days">Day 9-10 · 海岛收官</p>
+        <p>长山尾灯塔 → 三囱崖 → 青澳湾 → 2号公路 → 彩虹海 → 返程</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== GUILIN ====== -->
+<section class="section" id="guilin">
+  <div class="section-header">
+    <h2>第一章：桂林山水</h2>
+    <p class="tagline" style="color:var(--sage);">GUILIN · 3 DAYS</p>
+    <div class="divider-line" style="background:var(--sage);"></div>
+  </div>
+
+  <!-- Day 1 -->
+  <div class="day-section">
+    <div class="day-hero" style="background:linear-gradient(rgba(0,0,0,0.2),rgba(0,0,0,0.3)),url('images/guilin.jpg?w=900&h=400&fit=crop') center/cover;">
+      <div class="day-hero-overlay">
+        <div class="day-label">DAY 1</div>
+        <h3>桂林市区 — 轻松逛吃 + 夜景打卡</h3>
+        <div class="theme">关键词：地标 / 古街 / 夜景 / 美食</div>
+      </div>
+    </div>
+    <div class="spot-grid">
+      <div class="spot-card">
+        <div class="spot-card-img" style="background-image:url('https://images.unsplash.com/photo-1470004914212-05527e493e2f?w=400&h=250&fit=crop')">
+          <div class="spot-card-num">1</div>
+        </div>
+        <div class="spot-card-body">
+          <h4>象鼻山</h4>
+          <div class="spot-meta"><span class="free">免费</span><span>建议16:00后</span></div>
+          <p>桂林城市名片，山形似大象在江边饮水。黄昏时分光线柔和，拍出来自带滤镜感。新婚合影寓意「象征美好」。</p>
+          <div class="spot-tip">📷 从解放桥一侧拍全景，黄昏水面倒映金影，绝美。</div>
+        </div>
+      </div>
+      <div class="spot-card">
+        <div class="spot-card-img" style="background-image:url('images/guilin.jpg?w=400&h=250&fit=crop')">
+          <div class="spot-card-num">2</div>
+        </div>
+        <div class="spot-card-body">
+          <h4>东西巷</h4>
+          <div class="spot-meta"><span class="free">免费</span><span>全天开放</span></div>
+          <p>桂林版「宽窄巷子」，明清古建风貌，青石板路、马头墙、红灯笼，穿汉服走一圈仿佛穿越。</p>
+          <div class="spot-tip">🍜 推荐：老东江米粉（加酸笋！）、现蒸桂花糕。</div>
+        </div>
+      </div>
+      <div class="spot-card">
+        <div class="spot-card-img" style="background-image:url('images/guilin.jpg?w=400&h=250&fit=crop')">
+          <div class="spot-card-num">3</div>
+        </div>
+        <div class="spot-card-body">
+          <h4>日月双塔</h4>
+          <div class="spot-meta"><span class="free">外观免费</span><span>夜景最佳</span></div>
+          <p>杉湖中的铜塔与琉璃塔，一金一银。入夜后亮灯，双塔交相辉映，堪称桂林夜景天花板。</p>
+          <div class="spot-tip">📷 知音台码头附近可拍双塔+倒影，新人合影必打卡。</div>
+        </div>
+      </div>
+      <div class="spot-card">
+        <div class="spot-card-img" style="background-image:url('images/weizhou.jpg?w=400&h=250&fit=crop')">
+          <div class="spot-card-num">4</div>
+        </div>
+        <div class="spot-card-body">
+          <h4>两江四湖夜游</h4>
+          <div class="spot-meta"><span>船票约90-180元</span><span>约90分钟</span></div>
+          <p>坐船游览漓江、桃花江和四湖，两岸灯火璀璨，古桥宝塔次第掠过，像看一幅流动山水画卷。</p>
+          <div class="spot-tip">💡 选19:30-20:00班次，天黑后灯光效果最佳。</div>
+        </div>
+      </div>
+    </div>
+    <div class="spot-tip" style="margin-top:28px;background:var(--sage-light);border-color:var(--sage);color:#4A6B5A;font-weight:500;">
+      🏨 今日住宿：建议住东西巷附近，步行可达各景点，周边美食丰富。
+    </div>
+  </div>
+
+  <!-- Day 2 -->
+  <div class="day-section">
+    <div class="day-hero" style="background:linear-gradient(rgba(0,0,0,0.2),rgba(0,0,0,0.3)),url('https://images.unsplash.com/photo-1527004013197-933c4bb611b3?w=900&h=400&fit=crop') center/cover;">
+      <div class="day-hero-overlay">
+        <div class="day-label">DAY 2</div>
+        <h3>漓江 & 阳朔 — 山水精华的一天</h3>
+        <div class="theme">关键词：漓江 / 竹筏 / 田园 / 骑行</div>
+      </div>
+    </div>
+    <div class="spot-grid">
+      <div class="spot-card">
+        <div class="spot-card-img" style="background-image:url('images/nanao.jpg?w=400&h=250&fit=crop')">
+          <div class="spot-card-num">1</div>
+        </div>
+        <div class="spot-card-body">
+          <h4>漓江游船（桂林→阳朔）</h4>
+          <div class="spot-meta"><span class="paid">船票210-400元</span><span>约4小时</span></div>
+          <p>九马画山、黄布倒影（20元背景）、兴坪佳境全在航线上。「舟行碧波上，人在画中游」说的就是这里。</p>
+          <div class="spot-tip">💡 上船直奔甲板占好位置，带薄外套，甲板风大。</div>
+        </div>
+      </div>
+      <div class="spot-card">
+        <div class="spot-card-img" style="background-image:url('images/guilin.jpg?w=400&h=250&fit=crop')">
+          <div class="spot-card-num">2</div>
+        </div>
+        <div class="spot-card-body">
+          <h4>阳朔 & 十里画廊</h4>
+          <div class="spot-meta"><span class="free">免费</span><span>骑行约2-3小时</span></div>
+          <p>租电动车沿十里画廊骑行，峰峦叠嶂、田园如画。途中大榕树、月亮山、蝴蝶泉等景点可随意停留。</p>
+          <div class="spot-tip">🚲 路线：工农桥→大榕树→月亮山→返回，全程轻松。</div>
+        </div>
+      </div>
+      <div class="spot-card">
+        <div class="spot-card-img" style="background-image:url('https://images.unsplash.com/photo-1477959858617-67f85da6eee7?w=400&h=250&fit=crop')">
+          <div class="spot-card-num">3</div>
+        </div>
+        <div class="spot-card-body">
+          <h4>阳朔西街</h4>
+          <div class="spot-meta"><span class="free">免费</span><span>晚上最热闹</span></div>
+          <p>白天文艺小店，晚上变身酒吧街。手牵手慢逛，找家临街小店吃啤酒鱼，感受小城烟火气。</p>
+          <div class="spot-tip">🍜 推荐：谢大姐啤酒鱼、芒果帮芒果汁。</div>
+        </div>
+      </div>
+    </div>
+    <div class="spot-tip" style="margin-top:28px;background:var(--sage-light);border-color:var(--sage);color:#4A6B5A;font-weight:500;">
+      🏨 今日住宿：西街附近方便逛夜市，或遇龙河边民宿推窗见山。
+    </div>
+  </div>
+
+  <!-- Day 3 -->
+  <div class="day-section">
+    <div class="day-hero" style="background:linear-gradient(rgba(0,0,0,0.2),rgba(0,0,0,0.3)),url('https://images.unsplash.com/photo-1415604934674-561df9abf539?w=900&h=400&fit=crop') center/cover;">
+      <div class="day-hero-overlay">
+        <div class="day-label">DAY 3</div>
+        <h3>兴坪精华 — 日出 + 古镇 + 经典打卡</h3>
+        <div class="theme">关键词：晨雾 / 古镇 / 漓江 / 转场</div>
+      </div>
+    </div>
+    <div class="spot-grid">
+      <div class="spot-card">
+        <div class="spot-card-img" style="background-image:url('images/weizhou.jpg?w=400&h=250&fit=crop')">
+          <div class="spot-card-num">1</div>
+        </div>
+        <div class="spot-card-body">
+          <h4>相公山日出</h4>
+          <div class="spot-meta"><span class="paid">门票约60元</span><span>日出前到达</span></div>
+          <p>俯瞰漓江第一湾最佳点。凌晨五点起床，爬20分钟台阶到山顶，当太阳升起、晨雾缭绕——这一刻绝对值得早起。</p>
+          <div class="spot-tip">📷 带三脚架，拍延时摄影绝了。山顶风大注意保暖。</div>
+        </div>
+      </div>
+      <div class="spot-card">
+        <div class="spot-card-img" style="background-image:url('https://images.unsplash.com/photo-1513415756790-2ac1db1297d0?w=400&h=250&fit=crop')">
+          <div class="spot-card-num">2</div>
+        </div>
+        <div class="spot-card-body">
+          <h4>兴坪古镇</h4>
+          <div class="spot-meta"><span class="free">免费</span><span>1700年历史</span></div>
+          <p>漓江在此绕大弯，青石板路、老旧木门、斑驳砖墙，处处透着岁月痕迹。在老茶馆坐下来喝杯茶，看竹筏来往。</p>
+          <div class="spot-tip">💡 可以淘点竹编、木雕小物件当纪念品。</div>
+        </div>
+      </div>
+      <div class="spot-card">
+        <div class="spot-card-img" style="background-image:url('images/nanao.jpg?w=400&h=250&fit=crop')">
+          <div class="spot-card-num">3</div>
+        </div>
+        <div class="spot-card-body">
+          <h4>20元人民币背景</h4>
+          <div class="spot-meta"><span class="free">免费</span><span>经典打卡</span></div>
+          <p>黄布倒影观景台就是20元纸币背面风景原型。拿出一张20元合影——「这钱上的风景，我亲眼见到了」。</p>
+          <div class="spot-tip">📷 上午9-10点或下午4-5点光线最佳，江面倒影最清晰。</div>
+        </div>
+      </div>
+    </div>
+    <div class="transfer-box">
+      <h4>🚄 转场：桂林 → 北海</h4>
+      <p>从兴坪返回阳朔站/桂林站，乘动车前往北海。<br>桂林站→北海站 约4.5小时，票价约160-200元。<br>建议买下午15:00-16:00车次，晚上抵达正好去侨港吃夜宵。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ====== BEIHAI ====== -->
+<section class="section" id="beihai">
+  <div class="section-header">
+    <h2>第二章：北海 & 涠洲岛</h2>
+    <p class="tagline" style="color:var(--coral);">BEIHAI & WEIZHOU · 5 DAYS</p>
+    <div class="divider-line" style="background:var(--coral);"></div>
+  </div>
+
+  <!-- Day 4 -->
+  <div class="day-section">
+    <div class="day-hero" style="background:linear-gradient(rgba(0,0,0,0.2),rgba(0,0,0,0.3)),url('images/beihai.jpg?w=900&h=400&fit=crop') center/cover;">
+      <div class="day-hero-overlay">
+        <div class="day-label">DAY 4</div>
+        <h3>北海东线 — 银滩与侨港风情</h3>
+        <div class="theme">关键词：银滩 / 侨港 / 美食 / 日落</div>
+      </div>
+    </div>
+    <div class="spot-grid">
+      <div class="spot-card">
+        <div class="spot-card-img" style="background-image:url('images/beihai.jpg?w=400&h=250&fit=crop')">
+          <div class="spot-card-num">1</div>
+        </div>
+        <div class="spot-card-body">
+          <h4>北海银滩</h4>
+          <div class="spot-meta"><span class="free">免费</span><span>6:00-23:00</span></div>
+          <p>「天下第一滩」！石英砂沙滩白得发光、细如面粉。晴天海水蓝得透亮，日落时分整片天空染成橙红，浪漫指数爆表。</p>
+          <div class="spot-tip">⚠️ 中午太阳太烈，建议清早或日落前来。高峰期堵车，试试共享电动车。</div>
+        </div>
+      </div>
+      <div class="spot-card">
+        <div class="spot-card-img" style="background-image:url('images/beihai.jpg?w=400&h=250&fit=crop')">
+          <div class="spot-card-num">2</div>
+        </div>
+        <div class="spot-card-body">
+          <h4>侨港风情街</h4>
+          <div class="spot-meta"><span class="free">免费</span><span>全天开放</span></div>
+          <p>北海最具烟火气的美食街，满满越南风情。越南卷粉、虾饼、糖水、炒螺……一路逛吃根本停不下来。</p>
+          <div class="spot-tip">🍜 必吃：24幢糖水、有间冰室芒果炒冰、侨越世家卷粉。</div>
+        </div>
+      </div>
+      <div class="spot-card">
+        <div class="spot-card-img" style="background-image:url('images/beihai.jpg?w=400&h=250&fit=crop')">
+          <div class="spot-card-num">3</div>
+        </div>
+        <div class="spot-card-body">
+          <h4>冠头岭</h4>
+          <div class="spot-meta"><span class="free">免费</span><span>导航「海枯石烂」</span></div>
+          <p>市区「天然氧吧」，山脚下「海枯石烂」礁石群+白色灯塔，日落时分礁石配晚霞真的绝美。</p>
+          <div class="spot-tip">👟 穿防滑鞋，礁石上容易滑。名字寓意好，新婚打卡讨彩头。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 5 -->
+  <div class="day-section">
+    <div class="day-hero" style="background:linear-gradient(rgba(0,0,0,0.2),rgba(0,0,0,0.3)),url('images/beihai.jpg?w=900&h=400&fit=crop') center/cover;">
+      <div class="day-hero-overlay">
+        <div class="day-label">DAY 5</div>
+        <h3>北海西线 — 文艺村落与小众海湾</h3>
+        <div class="theme">关键词：流下村 / 紫霞湾 / 文艺</div>
+      </div>
+    </div>
+    <div class="spot-grid">
+      <div class="spot-card">
+        <div class="spot-card-img" style="background-image:url('images/guilin.jpg?w=400&h=250&fit=crop')">
+          <div class="spot-card-num">1</div>
+        </div>
+        <div class="spot-card-body">
+          <h4>流下村</h4>
+          <div class="spot-meta"><span class="free">免费</span><span>日系文艺</span></div>
+          <p>白墙青瓦配咖啡屋、文创店，像闯进宫崎骏动画。找个路边咖啡馆坐下，喝冰美式发呆，享受慢节奏渔村生活。</p>
+          <div class="spot-tip">📷 上午去光线柔和，人少出片。村里有不错民宿可以住一晚。</div>
+        </div>
+      </div>
+      <div class="spot-card">
+        <div class="spot-card-img" style="background-image:url('images/beihai.jpg?w=400&h=250&fit=crop')">
+          <div class="spot-card-num">2</div>
+        </div>
+        <div class="spot-card-body">
+          <h4>紫霞湾</h4>
+          <div class="spot-meta"><span class="free">免费</span><span>日落绝美</span></div>
+          <p>日落时天空透出淡紫色，海湾因此得名。人少景美、沙滩平缓，两个人安安静静待着，放松到极致。</p>
+          <div class="spot-tip">🌅 傍晚5点半左右到达，带小毯子坐沙滩等日落。</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="food-section" style="margin-top:40px;padding:40px 30px;border-radius:20px;">
+      <h3 style="color:var(--coral);text-align:center;font-family:'Noto Serif SC',serif;font-size:24px;margin-bottom:24px;">北海美食地图</h3>
+      <div class="food-grid">
+        <div class="food-card"><h4>西贡姑娘越南帽子火锅</h4><p>越南酸汤火锅，酸辣开胃，汤底清爽不腻。东南亚风格装修，光线柔和拍照好看。</p></div>
+        <div class="food-card"><h4>二十四幢糖水</h4><p>本地人常去，分量足、价格实惠。吃完超满足，走累了来一碗冰的很舒心。</p></div>
+        <div class="food-card"><h4>有间冰室</h4><p>芒果炒冰清爽不腻，板栗糖水软糯微甜，大热天来一份解暑一流。</p></div>
+        <div class="food-card"><h4>徐记猪脚粉</h4><p>猪脚超大一块，炖得软糯入味，粉也好吃！一碗下肚超满足。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== WEIZHOU ====== -->
+<section class="section" id="weizhou">
+  <div class="section-header">
+    <h2>涠洲岛 — 火山海岛慢生活</h2>
+    <p class="tagline" style="color:#6B8E9F;">WEIZHOU ISLAND · 2 DAYS</p>
+    <div class="divider-line" style="background:#6B8E9F;"></div>
+  </div>
+
+  <div class="transfer-box">
+    <h4>🚢 上岛须知</h4>
+    <p>北海国际客运港坐船前往涠洲岛，船程约80-110分钟。<br>
+    船票：150-180元；上岛门票：98元。<br>
+    <b>旺季船票特别紧张，提前3-5天在「来游吧」官网订票！</b></p>
+  </div>
+
+  <!-- Day 6 -->
+  <div class="day-section">
+    <div class="day-hero" style="background:linear-gradient(rgba(0,0,0,0.2),rgba(0,0,0,0.3)),url('images/beihai.jpg?w=900&h=400&fit=crop') center/cover;">
+      <div class="day-hero-overlay">
+        <div class="day-label">DAY 6</div>
+        <h3>涠洲岛西线 — 火山秘境 & 最美日落</h3>
+        <div class="theme">关键词：火山岩 / 日落 / 潜水</div>
+      </div>
+    </div>
+    <div class="spot-grid">
+      <div class="spot-card">
+        <div class="spot-card-img" style="background-image:url('images/weizhou.jpg?w=400&h=250&fit=crop')">
+          <div class="spot-card-num">1</div>
+        </div>
+        <div class="spot-card-body">
+          <h4>鳄鱼山景区（火山地质公园）</h4>
+          <div class="spot-meta"><span>含在98元门票</span><span>8:00-17:30</span></div>
+          <p>岛上核心景点！火山岩礁石+蓝绿海水，沿木栈道走可看火山口遗址、海蚀洞、海蚀平台，美得不像话。</p>
+          <div class="spot-tip">👟 要走一小段山路，穿舒服的鞋。全程约2-3小时。</div>
+        </div>
+      </div>
+      <div class="spot-card">
+        <div class="spot-card-img" style="background-image:url('images/beihai.jpg?w=400&h=250&fit=crop')">
+          <div class="spot-card-num">2</div>
+        </div>
+        <div class="spot-card-body">
+          <h4>滴水丹屏 & 石螺口海滩</h4>
+          <div class="spot-meta"><span class="free">免费</span><span>日落最佳</span></div>
+          <p>滴水丹屏是看日落的绝佳位置，夕阳把天空和海面染成金红色。石螺口海水清澈见底，适合潜水、捡贝壳。</p>
+          <div class="spot-tip">🤿 石螺口有潜水基地，体验浮潜看珊瑚热带鱼，超值得。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 7 -->
+  <div class="day-section">
+    <div class="day-hero" style="background:linear-gradient(rgba(0,0,0,0.2),rgba(0,0,0,0.3)),url('images/weizhou.jpg?w=900&h=400&fit=crop') center/cover;">
+      <div class="day-hero-overlay">
+        <div class="day-label">DAY 7</div>
+        <h3>涠洲岛东线 & 北线 — 日出 & 环岛</h3>
+        <div class="theme">关键词：日出 / 教堂 / 贝壳沙滩 / 蓝桥</div>
+      </div>
+    </div>
+    <div class="spot-grid">
+      <div class="spot-card">
+        <div class="spot-card-img" style="background-image:url('images/weizhou.jpg?w=400&h=250&fit=crop')">
+          <div class="spot-card-num">1</div>
+        </div>
+        <div class="spot-card-body">
+          <h4>五彩滩日出</h4>
+          <div class="spot-meta"><span class="free">免费</span><span>日出C位</span></div>
+          <p>涠洲岛看日出最佳地！退潮后大片彩色火山岩滩涂，晨光中呈现红黄绿褐多色。早起绝对值得。</p>
+          <div class="spot-tip">🦀 退潮时可抓小螃蟹、捡海螺，带个小桶和夹子。</div>
+        </div>
+      </div>
+      <div class="spot-card">
+        <div class="spot-card-img" style="background-image:url('images/weizhou.jpg?w=400&h=250&fit=crop')">
+          <div class="spot-card-num">2</div>
+        </div>
+        <div class="spot-card-body">
+          <h4>天主教堂 & 贝壳沙滩</h4>
+          <div class="spot-meta"><span>门票20元</span><span>百年法式老教堂</span></div>
+          <p>百年法式教堂，斑驳外墙+彩色玻璃窗，花园绿植鲜花环绕，超适合拍照。贝壳沙滩沙质最细腻，人少安静。</p>
+          <div class="spot-tip">⛪ 周日有礼拜活动，可以旁听感受氛围。</div>
+        </div>
+      </div>
+      <div class="spot-card">
+        <div class="spot-card-img" style="background-image:url('images/beihai.jpg?w=400&h=250&fit=crop')">
+          <div class="spot-card-num">3</div>
+        </div>
+        <div class="spot-card-body">
+          <h4>南湾街 & 蓝桥</h4>
+          <div class="spot-meta"><span class="free">免费</span><span>岛上最热闹</span></div>
+          <p>南湾街蓝白配色清新好看，海鲜市场现买现加工，吃着海鲜看夕阳。蓝桥白蓝配色，拍照自带清新滤镜。</p>
+          <div class="spot-tip">🦞 买海鲜记得砍价，加工费一般10-25元/道菜。</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tips-grid" style="margin-top:40px;">
+      <div class="tip-card">
+        <div class="tip-icon">🛵</div>
+        <div><h4>岛上交通</h4><p>租小电车日租30-50元，环岛自由。不想骑车可包车，一天150-200元。</p></div>
+      </div>
+      <div class="tip-card">
+        <div class="tip-icon">☀️</div>
+        <div><h4>防晒很重要</h4><p>紫外线非常强，选高倍防晒。阴天也要涂，不然几天就晒黑了。</p></div>
+      </div>
+      <div class="tip-card">
+        <div class="tip-icon">🦀</div>
+        <div><h4>海鲜避坑</h4><p>出租车司机推荐的海鲜排档多有合作抽成，自己去市场挑再加工更实惠。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== NANAO ====== -->
+<section class="section" id="nanao">
+  <div class="section-header">
+    <h2>第三章：南澳岛</h2>
+    <p class="tagline" style="color:var(--sand);">NANAO ISLAND · 2 DAYS</p>
+    <div class="divider-line" style="background:var(--sand);"></div>
+  </div>
+
+  <div class="transfer-box">
+    <h4>🚗 转场：北海 → 南澳岛</h4>
+    <p>北海→汕头 动车约6小时；抵达后公交/自驾通过南澳大桥上岛。<br>
+    <b>南澳大桥过桥费96元（单程，法定节假日免费）。</b>建议上午车次，傍晚上岛正好看日落。</p>
+  </div>
+
+  <!-- Day 9 -->
+  <div class="day-section">
+    <div class="day-hero" style="background:linear-gradient(rgba(0,0,0,0.2),rgba(0,0,0,0.3)),url('images/nanao.jpg?w=900&h=400&fit=crop') center/cover;">
+      <div class="day-hero-overlay">
+        <div class="day-label">DAY 9</div>
+        <h3>南澳岛南线 — 灯塔与海湾</h3>
+        <div class="theme">关键词：灯塔 / 沙滩 / 绿皮火车 / 日落</div>
+      </div>
+    </div>
+    <div class="spot-grid">
+      <div class="spot-card">
+        <div class="spot-card-img" style="background-image:url('images/beihai.jpg?w=400&h=250&fit=crop')">
+          <div class="spot-card-num">1</div>
+        </div>
+        <div class="spot-card-body">
+          <h4>长山尾灯塔</h4>
+          <div class="spot-meta"><span class="free">免费</span><span>南澳第一打卡</span></div>
+          <p>背靠南澳大桥的红色灯塔，傍晚日落从灯塔后落下，金辉洒在塔身上，南澳大桥如巨龙横卧海面——绝对封面照片。</p>
+          <div class="spot-tip">⚠️ 南澳大桥全路段禁停，不要下车拍照，很危险。</div>
+        </div>
+      </div>
+      <div class="spot-card">
+        <div class="spot-card-img" style="background-image:url('images/nanao.jpg?w=400&h=250&fit=crop')">
+          <div class="spot-card-num">2</div>
+        </div>
+        <div class="spot-card-body">
+          <h4>钱澳湾 & 三囱崖灯塔</h4>
+          <div class="spot-meta"><span class="free">免费</span><span>冰淇淋双子塔</span></div>
+          <p>钱澳湾绿皮火车在沙滩上，背后是蔚蓝大海，复古又浪漫。三囱崖红白相间双子灯塔像巨大冰淇淋，南澳岛最上镜灯塔。</p>
+          <div class="spot-tip">📷 三囱崖建议带长焦镜头，拍灯塔+海浪压缩感。</div>
+        </div>
+      </div>
+      <div class="spot-card">
+        <div class="spot-card-img" style="background-image:url('images/beihai.jpg?w=400&h=250&fit=crop')">
+          <div class="spot-card-num">3</div>
+        </div>
+        <div class="spot-card-body">
+          <h4>青澳湾 & 自然之门</h4>
+          <div class="spot-card-meta"><span class="free">免费</span><span>东方夏威夷</span></div>
+          <p>月牙形海滩，沙白水清，被誉为「东方夏威夷」。旁边的自然之门是北回归线标志塔，夏至可看「立竿无影」奇观。</p>
+          <div class="spot-tip">🏊 青澳湾最宜游泳，配套设施也最完善。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 10 -->
+  <div class="day-section">
+    <div class="day-hero" style="background:linear-gradient(rgba(0,0,0,0.2),rgba(0,0,0,0.3)),url('images/weizhou.jpg?w=900&h=400&fit=crop') center/cover;">
+      <div class="day-hero-overlay">
+        <div class="day-label">DAY 10</div>
+        <h3>南澳岛东线 — 环岛收官之旅</h3>
+        <div class="theme">关键词：2号公路 / 彩虹海 / 孤独的树</div>
+      </div>
+    </div>
+    <div class="spot-grid">
+      <div class="spot-card">
+        <div class="spot-card-img" style="background-image:url('images/nanao.jpg?w=400&h=250&fit=crop')">
+          <div class="spot-card-num">1</div>
+        </div>
+        <div class="spot-card-body">
+          <h4>2号公路</h4>
+          <div class="spot-meta"><span class="free">免费</span><span>电影感公路</span></div>
+          <p>《绿光森林》同款森系公路，两旁茂密热带植物像绿色隧道。驾车穿过，阳光透过树叶洒下来，随手一拍都是电影感。</p>
+          <div class="spot-tip">🚗 建议骑电动车慢慢逛，随时停下来拍照。</div>
+        </div>
+      </div>
+      <div class="spot-card">
+        <div class="spot-card-img" style="background-image:url('images/weizhou.jpg?w=400&h=250&fit=crop')">
+          <div class="spot-card-num">2</div>
+        </div>
+        <div class="spot-card-body">
+          <h4>彩虹海 & 孤独的树</h4>
+          <div class="spot-meta"><span class="free">免费</span><span>必打卡</span></div>
+          <p>五彩浮桶铺满海面，像上帝打翻了调色盘。附近的「孤独的树」独自立在海边，有一种倔强的美感。</p>
+          <div class="spot-tip">📷 彩虹海建议从高处俯瞰，导航到「走马埔村」观景台。</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="food-section" style="margin-top:40px;padding:40px 30px;border-radius:20px;">
+      <h3 style="color:var(--sand);text-align:center;font-family:'Noto Serif SC',serif;font-size:24px;margin-bottom:24px;">南澳岛美食安利</h3>
+      <div class="food-grid">
+        <div class="food-card"><h4>四季香鹅肉</h4><p>开了几十年的街坊老店，卤鹅香而不腻，还可以真空打包当手信。</p></div>
+        <div class="food-card"><h4>如如糯米糍</h4><p>现打现做，水果馅超足，超大芒果糯米糍清香巨甜，一口满足。</p></div>
+        <div class="food-card"><h4>四海鲜蒸</h4><p>本地人强推！人均60+吃到海鲜大咖，海景餐厅边吃边看落日，绝了。</p></div>
+        <div class="food-card"><h4>南澳岛果汁冰</h4><p>新鲜水果+冰块现榨，牛油果系列和芒果系列都浓郁顺滑，解暑一流。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== TIPS ====== -->
+<section class="section" id="tips">
+  <div class="section-header">
+    <h2>实用攻略汇总</h2>
+    <p class="tagline" style="color:var(--navy);">TRAVEL TIPS & CHECKLIST</p>
+    <div class="divider-line" style="background:var(--navy);"></div>
+  </div>
+
+  <div style="margin-bottom:40px;">
+    <h3 style="font-family:'Noto Serif SC',serif;font-size:22px;margin-bottom:16px;color:var(--coral);">交通指南</h3>
+    <table class="info-table">
+      <tr><th>路段</th><th>交通方式</th><th>时长</th><th>参考价格</th></tr>
+      <tr><td>桂林→北海</td><td>动车</td><td>约4.5小时</td><td>¥160-200</td></tr>
+      <tr><td>北海→涠洲岛</td><td>客轮</td><td>约80-110分钟</td><td>¥150-180</td></tr>
+      <tr><td>涠洲岛上岛费</td><td>景区门票</td><td>—</td><td>¥98</td></tr>
+      <tr><td>北海→汕头</td><td>动车</td><td>约6小时</td><td>¥250-350</td></tr>
+      <tr><td>汕头→南澳岛</td><td>公交/自驾</td><td>约1-1.5小时</td><td>公交¥10-15 / 过桥费¥96</td></tr>
+    </table>
+  </div>
+
+  <div style="margin-bottom:40px;">
+    <h3 style="font-family:'Noto Serif SC',serif;font-size:22px;margin-bottom:16px;color:var(--sage);">住宿建议</h3>
+    <div class="tips-grid">
+      <div class="tip-card">
+        <div class="tip-icon" style="background:var(--sage);">桂</div>
+        <div><h4>桂林</h4><p>住东西巷附近步行可达景点；阳朔住西街附近或遇龙河边民宿。</p></div>
+      </div>
+      <div class="tip-card">
+        <div class="tip-icon" style="background:var(--coral);">北</div>
+        <div><h4>北海</h4><p>银滩附近步行到沙滩；侨港周边离码头近，去涠洲岛最方便。</p></div>
+      </div>
+      <div class="tip-card">
+        <div class="tip-icon" style="background:#6B8E9F;">涠</div>
+        <div><h4>涠洲岛</h4><p>住南湾街（吃饭方便）或滴水村（看日落方便）。提前预订海景民宿。</p></div>
+      </div>
+      <div class="tip-card">
+        <div class="tip-icon" style="background:var(--sand);color:var(--navy);">南</div>
+        <div><h4>南澳岛</h4><p>住后宅镇（县城中心）或青澳湾附近（看日出方便）。</p></div>
+      </div>
+    </div>
+  </div>
+
+  <div>
+    <h3 style="font-family:'Noto Serif SC',serif;font-size:22px;margin-bottom:16px;color:var(--sand);">必备清单</h3>
+    <div class="overview-grid" style="grid-template-columns:repeat(4,1fr);">
+      <div class="overview-card" style="cursor:default;">
+        <div class="overview-card-body">
+          <h4 style="font-size:17px;">🧴 防晒装备</h4>
+          <p style="font-size:13px;">高倍防晒霜SPF50+、防晒喷雾、遮阳帽、太阳镜、防晒衣</p>
+        </div>
+      </div>
+      <div class="overview-card" style="cursor:default;">
+        <div class="overview-card-body">
+          <h4 style="font-size:17px;">👕 衣物</h4>
+          <p style="font-size:13px;">轻薄夏装、泳衣、沙滩裙、薄外套、防滑拖鞋</p>
+        </div>
+      </div>
+      <div class="overview-card" style="cursor:default;">
+        <div class="overview-card-body">
+          <h4 style="font-size:17px;">📱 电子设备</h4>
+          <p style="font-size:13px;">充电宝、相机/GoPro、三脚架、防水袋</p>
+        </div>
+      </div>
+      <div class="overview-card" style="cursor:default;">
+        <div class="overview-card-body">
+          <h4 style="font-size:17px;">💊 其他</h4>
+          <p style="font-size:13px;">身份证、晕船药、驱蚊液、肠胃药、创可贴</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== FINAL ====== -->
+<section class="final-section">
+  <h2>祝你们旅途愉快</h2>
+  <p>这10天，从桂林山水的温婉，到北海银滩的辽阔，<br>
+  从涠洲岛的火山秘境，到南澳岛的灯塔日落——<br>
+  愿每一道风景都成为你们共同的记忆。</p>
+  <div class="footer-note">HONEYMOON TRAVEL GUIDE · 2026</div>
+</section>
+
+<!-- ====== BACK TO TOP ====== -->
+<button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+// ====== Particles ======
+(function() {
+  const c = document.getElementById('particles');
+  const colors = ['#E07A5F','#81B29A','#F2CC8F','#3D405B'];
+  for (let i = 0; i < 15; i++) {
+    const p = document.createElement('div');
+    p.className = 'particle';
+    const size = Math.random() * 80 + 20;
+    p.style.cssText = `
+      width:${size}px;height:${size}px;
+      background:${colors[Math.floor(Math.random()*colors.length)]};
+      left:${Math.random()*100}%;top:${Math.random()*100}%;
+      animation-delay:${Math.random()*10}s;
+      animation-duration:${15+Math.random()*15}s;
+    `;
+    c.appendChild(p);
+  }
+})();
+
+// ====== Nav scroll ======
+window.addEventListener('scroll', function() {
+  document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 80);
+  document.getElementById('backTop').classList.toggle('visible', window.scrollY > 400);
+});
+
+// ====== Scroll reveal ======
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+document.querySelectorAll('.overview-card, .route-item, .spot-card, .food-card, .tip-card').forEach(el => {
+  observer.observe(el);
+});
+
+// ====== Smooth nav links ======
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', function(e) {
+    e.preventDefault();
+    const target = document.querySelector(this.getAttribute('href'));
+    if (target) target.scrollIntoView({ behavior: 'smooth' });
+  });
+});
+</script>
+</body>
+</html>
